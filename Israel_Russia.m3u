@@ -1,0 +1,3 @@
+#EXTM3U
+# Failed to load Israel: HTTPSConnectionPool(host='iptv-org.github.io', port=443): Max retries exceeded with url: /iptv/countries/il.m3u (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f7833686d60>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution'))
+# Failed to load Russia: HTTPSConnectionPool(host='iptv-org.github.io', port=443): Max retries exceeded with url: /iptv/countries/ru.m3u (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f78336f53e0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution'))
